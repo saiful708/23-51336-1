@@ -14,3 +14,13 @@
 
 \- Invalid login credentials should not allow access.
 
+
+
+\## D-02: View My Profile
+
+
+
+\- Driver can view their profile.
+
+\- Profile information is displayed.
+

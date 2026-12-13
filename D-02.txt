@@ -1,0 +1,16 @@
+# D-02: View My Profile
+
+**Feature:** Driver Profile Viewing
+
+**User Story:**
+
+As a Driver, I want to view my profile so that I can check my personal information.
+
+**Description:**
+
+As a Driver, I want to view my profile so that I can check my personal information. I want to see my name, contact number, and other profile details. This will help me verify my information and know what details are stored in my account.
+
+**Acceptance Criteria:**
+
+- Driver can view their profile.
+- Profile information is displayed.
